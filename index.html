@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MihnofDev — Telegram Bots, Mini Apps & Crypto Market Tools</title>
+  <meta name="description" content="Independent developer building production Telegram bots, Mini Apps, exchange scanners, scrapers, and AI automations in Python and TypeScript." />
+  <meta property="og:title" content="MihnofDev — Telegram Bots, Mini Apps & Crypto Market Tools" />
+  <meta property="og:description" content="Live Telegram bots, Mini Apps, cross-exchange scanners, and custom AI automations built in Python and TypeScript." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mihnof.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="MihnofDev home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>MihnofDev</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href="#featured" data-i18n="nav_work">Live product</a>
+        <a href="#repos" data-i18n="nav_code">Open source</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://t.me/MihnofDev" target="_blank" rel="noopener" data-i18n="nav_cta">Message on Telegram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 data-i18n="hero_title">Telegram bots, Mini Apps, and live crypto market tools.</h1>
+          <p class="lead" data-i18n="hero_lead">
+            I design, build, and deploy practical automation in Python and TypeScript: cross-exchange scanners, Telegram Mini Apps, scrapers, alert pipelines, and AI workflows that run reliably in production.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://t.me/MihnofDev" target="_blank" rel="noopener" data-i18n="hero_cta_primary">Discuss a project on Telegram</a>
+            <a class="btn btn-ghost" href="https://github.com/Mihnof" target="_blank" rel="noopener" data-i18n="hero_cta_secondary">View GitHub repositories</a>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt data-i18n="fact_stack_label">Core stack</dt>
+              <dd>Python, TypeScript, Node.js, SQLite, REST &amp; WebSockets</dd>
+            </div>
+            <div>
+              <dt data-i18n="fact_delivery_label">Typical prototype</dt>
+              <dd data-i18n="fact_delivery_val">Working build with tests in 1–3 days</dd>
+            </div>
+            <div>
+              <dt data-i18n="fact_pay_label">Settlement</dt>
+              <dd>USDT, USDC, SOL, Telegram Stars</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="live-panel" aria-labelledby="live-panel-title">
+          <div class="panel-head">
+            <div>
+              <h2 id="live-panel-title" data-i18n="widget_title">Live feed from my production API</h2>
+              <p class="panel-sub" id="widget-meta" data-i18n="widget_loading">Connecting to funding-radar-bot.onrender.com...</p>
+            </div>
+            <span class="live-dot" id="live-status" data-i18n="widget_live">Live</span>
+          </div>
+
+          <div class="widget-tabs" role="tablist" aria-label="Live market views">
+            <button type="button" class="wtab active" role="tab" aria-selected="true" data-tab="clean" data-i18n="tab_clean">Clean spreads</button>
+            <button type="button" class="wtab" role="tab" aria-selected="false" data-tab="whales" data-i18n="tab_crowding">OI crowding</button>
+          </div>
+
+          <div class="widget-list" id="widget-list" aria-live="polite">
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+          </div>
+
+          <div class="panel-foot">
+            <a href="https://t.me/PerpFundingRadarBot" target="_blank" rel="noopener" data-i18n="widget_open_bot">Open @PerpFundingRadarBot</a>
+            <a href="https://funding-radar-bot.onrender.com/app" target="_blank" rel="noopener" data-i18n="widget_open_app">Open full Mini App</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="feat_heading">Featured production system</h2>
+          <p data-i18n="feat_sub">A live commercial Telegram bot, Mini App, and public alerts channel built end-to-end with zero third-party runtime dependencies.</p>
+        </div>
+
+        <article class="feature-stage">
+          <div class="feature-info">
+            <h3>Perp Funding Radar</h3>
+            <p data-i18n="feat_desc">
+              Monitors over 2,500 perpetual futures contracts across Bybit, Bitget, OKX, and Hyperliquid in real time. Normalizes 1h, 4h, and 8h funding schedules into comparable APR using fixed-point Decimal math, flags mark-price basis traps, estimates 4-leg taker break-even hours, and tracks Open Interest crowding zones.
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="feat_p1">Telegram Bot + embedded HTTPS Mini App served from one Render instance</li>
+              <li data-i18n="feat_p2">Automated 4-hour market digests posted to @PerpFundingAlerts</li>
+              <li data-i18n="feat_p3">Built-in Telegram Stars &amp; on-chain crypto subscription workflow plus 7-day feedback trials</li>
+              <li data-i18n="feat_p4">Verified public listing on TG.app with open-source scanner core and unit tests</li>
+            </ul>
+            <div class="link-row">
+              <a class="btn btn-primary" href="https://t.me/PerpFundingRadarBot" target="_blank" rel="noopener" data-i18n="feat_btn_bot">Launch Telegram Bot</a>
+              <a class="btn btn-ghost" href="https://tg.app/apps/perp-funding-radar" target="_blank" rel="noopener" data-i18n="feat_btn_tgapp">Verified on TG.app</a>
+              <a class="btn btn-ghost" href="https://github.com/Mihnof/perp-funding-radar" target="_blank" rel="noopener" data-i18n="feat_btn_src">Inspect source</a>
+            </div>
+          </div>
+
+          <div class="feature-media" aria-label="Perp Funding Radar Mini App screenshots">
+            <figure class="phone-shot">
+              <img src="assets/miniapp-clean.png" alt="Perp Funding Radar Mini App showing clean spreads" width="390" height="844" loading="lazy" />
+            </figure>
+            <figure class="phone-shot secondary">
+              <img src="assets/miniapp-crowding.png" alt="Perp Funding Radar Mini App showing Hyperliquid Open Interest crowding" width="390" height="844" loading="lazy" />
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="repos">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="repos_heading">Public repositories &amp; contributions</h2>
+          <p data-i18n="repos_sub">Clean, testable code you can run locally in seconds — no bloated frameworks or broken dependencies.</p>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-row">
+            <div class="ledger-main">
+              <h3><a href="https://github.com/Mihnof/hl-crowding-ts" target="_blank" rel="noopener">hl-crowding-ts</a></h3>
+              <p data-i18n="repo_hl_desc">Zero-dependency TypeScript/Node.js CLI monitor for Hyperliquid perpetual funding crowding, Open Interest depth, and squeeze zones. Supports JSON piping, watch mode, and node:test suites.</p>
+            </div>
+            <div class="ledger-meta">
+              <span class="lang-tag ts">TypeScript</span>
+              <a class="text-link" href="https://github.com/Mihnof/hl-crowding-ts" target="_blank" rel="noopener" data-i18n="view_code">Repository</a>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-main">
+              <h3><a href="https://github.com/Mihnof/perp-funding-radar" target="_blank" rel="noopener">perp-funding-radar</a></h3>
+              <p data-i18n="repo_perp_desc">Open-source multi-exchange perpetual funding scanner core powering @PerpFundingRadarBot. Concurrent Bybit, Bitget, OKX, and Hyperliquid fetching with exact Decimal math and GitHub Actions CI.</p>
+            </div>
+            <div class="ledger-meta">
+              <span class="lang-tag py">Python</span>
+              <a class="text-link" href="https://github.com/Mihnof/perp-funding-radar" target="_blank" rel="noopener" data-i18n="view_code">Repository</a>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-main">
+              <h3><a href="https://github.com/Mihnof/crypto-spread-monitor" target="_blank" rel="noopener">crypto-spread-monitor</a></h3>
+              <p data-i18n="repo_spot_desc">Concurrent spot quote and cross-exchange spread monitor across Bitget, Bybit, OKX, and KuCoin with Telegram threshold alerts and an HTML snapshot dashboard.</p>
+            </div>
+            <div class="ledger-meta">
+              <span class="lang-tag py">Python</span>
+              <a class="text-link" href="https://github.com/Mihnof/crypto-spread-monitor" target="_blank" rel="noopener" data-i18n="view_code">Repository</a>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-main">
+              <h3><a href="https://github.com/Mihnof/tg-lead-alert-bot" target="_blank" rel="noopener">tg-lead-alert-bot</a></h3>
+              <p data-i18n="repo_lead_desc">Lightweight Python Telegram lead intake bot with SQLite persistence, instant admin routing, CSV export, and automated unit tests.</p>
+            </div>
+            <div class="ledger-meta">
+              <span class="lang-tag py">Python</span>
+              <a class="text-link" href="https://github.com/Mihnof/tg-lead-alert-bot" target="_blank" rel="noopener" data-i18n="view_code">Repository</a>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-main">
+              <h3><a href="https://github.com/BYTEX-TRADE/bytex/pulls?q=author%3AMihnof" target="_blank" rel="noopener">BYTEX Engine Contributions</a></h3>
+              <p data-i18n="repo_bytex_desc">Open-source pull requests to the .NET 10 algorithmic trading engine: built-in STOCHRSI indicator (#3943), Bitget spot sandbox adapter config (#3944), C# plugin strategy (#3945), and Ichimoku/MFI strategy (#4110).</p>
+            </div>
+            <div class="ledger-meta">
+              <span class="lang-tag cs">C# / .NET</span>
+              <a class="text-link" href="https://github.com/BYTEX-TRADE/bytex/pulls?q=author%3AMihnof" target="_blank" rel="noopener" data-i18n="view_prs">Pull requests</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="srv_heading">What you can hire me to build</h2>
+          <p data-i18n="srv_sub">Fixed-scope tasks or ongoing tool development. Direct communication, clear milestones, and clean handoff.</p>
+        </div>
+
+        <div class="scope-grid">
+          <div class="scope-col">
+            <h3 data-i18n="srv1_title">Telegram bots &amp; Mini Apps</h3>
+            <p data-i18n="srv1_desc">Lead capture funnels, paid subscription bots with Telegram Stars or crypto verification, interactive WebApps, admin notifications, and scheduled channel autoposting.</p>
+          </div>
+          <div class="scope-col">
+            <h3 data-i18n="srv2_title">Crypto scanners &amp; data feeds</h3>
+            <p data-i18n="srv2_desc">Read-only exchange monitors across CEX &amp; DEX APIs (Bybit, Bitget, OKX, Hyperliquid), Open Interest and funding trackers, price alert engines, and custom dashboards.</p>
+          </div>
+          <div class="scope-col">
+            <h3 data-i18n="srv3_title">Scrapers &amp; AI automations</h3>
+            <p data-i18n="srv3_desc">Automated web and Telegram monitoring, LLM content and triage workflows, Google Sheets / SQLite / Postgres pipelines, and reliable background workers.</p>
+          </div>
+        </div>
+
+        <div class="order-banner">
+          <div>
+            <h3 data-i18n="cta_title">Have a bot, scanner, or automation in mind?</h3>
+            <p data-i18n="cta_desc">Send a short description of your task on Telegram. I usually reply quickly with an honest scope estimate and timeline.</p>
+          </div>
+          <a class="btn btn-primary" href="https://t.me/MihnofDev" target="_blank" rel="noopener" data-i18n="cta_btn">Write to @MihnofDev</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 MihnofDev</span>
+      <div class="footer-links">
+        <a href="https://t.me/MihnofDev" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://github.com/Mihnof" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://x.com/MihnofDev" target="_blank" rel="noopener">X</a>
+        <a href="https://t.me/PerpFundingRadarBot" target="_blank" rel="noopener">@PerpFundingRadarBot</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
