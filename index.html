@@ -24,6 +24,7 @@
       <nav class="topnav" aria-label="Primary">
         <a href="#featured" data-i18n="nav_work">Live product</a>
         <a href="#repos" data-i18n="nav_code">Open source</a>
+        <a href="#kit" data-i18n="nav_kit">Starter kit</a>
         <a href="#services" data-i18n="nav_services">Services</a>
         <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
@@ -192,6 +193,50 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="kit">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="kit_heading">Ready-to-deploy Starter Kit</h2>
+          <p data-i18n="kit_sub">Want to launch your own monetized Telegram bot + Mini App this weekend without building boilerplate from scratch?</p>
+        </div>
+
+        <article class="kit-card">
+          <div class="kit-main">
+            <div class="kit-title-row">
+              <h3 data-i18n="kit_name">Telegram Bot + Mini App Starter Kit (v1.0)</h3>
+              <span class="price-pill" data-i18n="kit_price">$49 one-time</span>
+            </div>
+            <p data-i18n="kit_desc">
+              Complete zero-dependency Python 3.11+ source archive ready to deploy on Render Free Tier in 5 minutes. Ships with a live Hyperliquid/Bybit feed you can swap for your own API or scraper in one function.
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="kit_p1">Free (Top 3) vs PRO (Top 15 + background alerts) user gating in SQLite WAL mode</li>
+              <li data-i18n="kit_p2">Built-in Telegram Stars instant checkout + EVM / Solana TX payment verification &amp; /grant admin flow</li>
+              <li data-i18n="kit_p3">Embedded mobile-first HTTPS Mini App (/app), CORS JSON API (/api/data), and catalog-ready /privacy page</li>
+              <li data-i18n="kit_p4">One-time 7-day PRO feedback trial funnel + automated unit test suite &amp; Render Blueprint</li>
+            </ul>
+            <div class="link-row">
+              <a class="btn btn-primary" href="https://t.me/MihnofDev?text=Hi!%20I%20want%20to%20buy%20the%20%2449%20Telegram%20Bot%20%2B%20Mini%20App%20Starter%20Kit" target="_blank" rel="noopener" data-i18n="kit_btn_buy">Get Starter Kit ($49 USDT / Stars)</a>
+              <a class="btn btn-ghost" href="https://funding-radar-bot.onrender.com/app" target="_blank" rel="noopener" data-i18n="kit_btn_demo">Preview live Mini App</a>
+            </div>
+          </div>
+
+          <aside class="kit-manifest" aria-label="Included files">
+            <div class="manifest-head" data-i18n="kit_files_title">Included in the archive (8 files)</div>
+            <ul class="manifest-list">
+              <li><code>bot.py</code> <span data-i18n="kf_bot">Bot engine, Stars/crypto PRO &amp; web server</span></li>
+              <li><code>miniapp.py</code> <span data-i18n="kf_app">Dark mobile Telegram WebApp &amp; Privacy page</span></li>
+              <li><code>feed.py</code> <span data-i18n="kf_feed">Pluggable live Hyperliquid + Bybit data feed</span></li>
+              <li><code>store.py</code> <span data-i18n="kf_store">SQLite WAL storage for users &amp; TX claims</span></li>
+              <li><code>test_kit.py</code> <span data-i18n="kf_test">Unit tests covering bot, payments &amp; HTTP API</span></li>
+              <li><code>render.yaml</code> <span data-i18n="kf_render">1-click Render Free Tier cloud config</span></li>
+              <li><code>README.md</code> <span data-i18n="kf_readme">5-minute deploy + @BotFather setup guide</span></li>
+            </ul>
+          </aside>
+        </article>
       </div>
     </section>
 
